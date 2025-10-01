@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rialo Aura – Personality Match</title>
+  <meta name="description" content="Discover your Rialo Aura in 5 quick questions." />
+  <link rel="preload" href="assets/logo.png" as="image">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="assets/logo.png" alt="Rialo logo" class="logo" />
+      <span class="brand-text">Rialo Aura</span>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- Intro Screen -->
+    <section id="intro-screen" class="card">
+      <h1>Rialo Personality Match</h1>
+      <p class="intro">
+        Rialo has never been about Discord roles or testnet points. It’s about discovering what Rialo is to <em>you</em>.
+        Answer 5 quick questions to reveal your <strong>Rialo Aura</strong>.
+      </p>
+      <button id="start-btn" class="btn primary">Start Game</button>
+    </section>
+
+    <!-- Quiz Screen -->
+    <section id="quiz-screen" class="card hidden" aria-live="polite">
+      <div class="progress">
+        <div id="progress-bar" class="bar"></div>
+        <div id="progress-text" class="progress-text">Q1 / 5</div>
+      </div>
+
+      <h2 id="question-text"></h2>
+      <div id="answers" class="answers"></div>
+
+      <div class="controls">
+        <button id="prev-btn" class="btn secondary">Back</button>
+        <button id="next-btn" class="btn secondary">Next</button>
+      </div>
+    </section>
+
+    <!-- Result Screen -->
+    <section id="result-screen" class="card hidden">
+      <div class="result-header">
+        <h2>Your Rialo Aura</h2>
+        <p id="result-name" class="aura-name"></p>
+      </div>
+
+      <img id="result-image" class="result-image" alt="Your aura badge" />
+
+      <p id="result-desc" class="result-desc"></p>
+
+      <div class="share-row">
+        <a id="share-btn" class="btn primary" target="_blank" rel="noopener">Share your Aura on X</a>
+        <button id="replay-btn" class="btn ghost">Play Again</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Find out your Rialo Aura, made by <a href="https://x.com/sscorpy_" target="_blank" rel="noopener">@sscorpy_</a></span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
